@@ -1,0 +1,14 @@
+:root {
+  background: #0f172a;
+  color: white;
+}
+
+body {
+  margin: 0;
+  background: #0f172a;
+  color: white;
+}
+
+button {
+  font-family: inherit;
+}
